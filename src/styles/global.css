@@ -1,0 +1,81 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: #f5f6fa;
+  color: #1e293b;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.25);
+  outline-offset: 2px;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f6fa;
+  color: #1e293b;
+}
+
+.app-container.dark {
+  background: #111827;
+  color: #f1f5f9;
+}
+
+.app-container.dark .main-content,
+.app-container.dark .dashboard-content {
+  background: #111827;
+}
+
+.app-container.dark .stat-card,
+.app-container.dark .note-card,
+.app-container.dark .top-header {
+  background: #1f2937;
+  color: #f1f5f9;
+  border-color: #374151;
+}
+
+.app-container.dark .note-card p,
+.app-container.dark .stat-card p,
+.app-container.dark .welcome-description,
+.app-container.dark .notes-heading p {
+  color: #cbd5e1;
+}
+
+.app-container.dark input,
+.app-container.dark textarea,
+.app-container.dark select {
+  background: #374151;
+  color: #f1f5f9;
+  border-color: #4b5563;
+}
+
+button {
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+}
